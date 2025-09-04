@@ -1,0 +1,15 @@
+# Python-specific ignores
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyCharm-specific ignores
+.idea/
+
+# Virtual environments
+venv/
+env/
+*.env
+
+# macOS-specific
+.DS_Store
